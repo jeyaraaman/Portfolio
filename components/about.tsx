@@ -2,9 +2,9 @@ import { Reveal } from '@/components/reveal'
 
 const stats = [
   { value: '3', label: 'Internships' },
-  { value: '3', label: 'Major Projects' },
-  { value: 'Python', label: 'Full Stack' },
-  { value: 'AI', label: 'Computer Vision' },
+  { value: '4', label: 'Major Projects' },
+  { value: 'Full Stack', label: 'Web Development' },
+  { value: 'AI & CV', label: 'Intelligent Systems' },
 ]
 
 export function About() {
@@ -19,30 +19,44 @@ export function About() {
         </p>
 
         <h2 className="mt-3 text-balance text-4xl font-bold tracking-tight sm:text-5xl">
-          Passionate about building intelligent software solutions.
+          Building full-stack applications and intelligent AI solutions.
         </h2>
       </Reveal>
 
       <div className="mt-12 grid gap-12 lg:grid-cols-2 lg:gap-16">
 
         {/* Left */}
-
         <Reveal delay={0.05}>
           <div className="space-y-6 text-pretty leading-8 text-muted-foreground">
 
             <p>
-              I am a Python Full-Stack Developer passionate about building scalable web applications and AI-powered solutions. My experience spans Django-based full-stack development, REST APIs, and modern web technologies, along with practical applications of Machine Learning and Computer Vision using TensorFlow, OpenCV, YOLOv8-OBB, and Tesseract OCR.
+              I am a Full-Stack Developer with hands-on experience in building
+              modern web applications using Python, Django, Django REST
+              Framework, PostgreSQL, JavaScript, TypeScript, React, and
+              Next.js. I enjoy developing applications end-to-end, from
+              responsive frontend interfaces to backend APIs and database
+              design.
             </p>
 
             <p>
-              Through internships and personal projects, I have developed intelligent systems including AI-powered fall detection, drone obstacle detection, and real-time OCR applications, combining software engineering with applied Artificial Intelligence.
+              Along with full-stack development, I have practical experience in
+              Artificial Intelligence and Computer Vision. My projects include
+              an AI-powered fall detection system using a CNN-GRU deep learning
+              model and a drone obstacle detection system using YOLOv8-OBB and
+              stereo vision.
+            </p>
+
+            <p>
+              I enjoy solving real-world engineering problems by combining
+              software development, Artificial Intelligence, Machine Learning,
+              and Computer Vision technologies to build practical and
+              intelligent solutions.
             </p>
 
           </div>
         </Reveal>
 
         {/* Right */}
-
         <div className="grid grid-cols-2 gap-4">
 
           {stats.map((stat, i) => (
@@ -52,7 +66,7 @@ export function About() {
             >
               <div className="glass rounded-2xl border border-border p-6 transition-all duration-300 hover:-translate-y-2 hover:border-primary/40">
 
-                <p className="text-3xl font-bold text-primary text-glow">
+                <p className="text-glow text-2xl font-bold text-primary sm:text-3xl">
                   {stat.value}
                 </p>
 

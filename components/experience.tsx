@@ -4,7 +4,7 @@ const experiences = [
   {
     role: 'Python Full-Stack + AI Intern',
     company: 'Careerschool HR Solutions',
-    period: 'Feb 2026 – Present',
+    period: 'Feb 2026 – Aug 2026',
     points: [
       'Build and maintain full-stack web applications using Python and Django following the MVT architecture.',
       'Design responsive, cross-browser user interfaces with HTML5, CSS3, JavaScript (ES6+), and CSS Grid/Flexbox, backed by SQL-driven data models.',
