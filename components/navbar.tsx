@@ -86,7 +86,7 @@ export function Navbar() {
     </p>
 
     <p className="text-xs text-muted-foreground">
-      Python Full Stack Developer
+      Python Full Stack Developer & AI Engineer
     </p>
   </div>
 </a>

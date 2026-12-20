@@ -1,3 +1,4 @@
+
 import { Reveal } from '@/components/reveal'
 
 import {
@@ -13,6 +14,11 @@ import {
   BookOpen,
   Network,
   ShieldCheck,
+  Cpu,
+  Workflow,
+  Container,
+  Search,
+  FileCode,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -73,13 +79,17 @@ const skillGroups: SkillGroup[] = [
 
   {
     icon: Layout,
-    title: 'Frontend Technologies',
+    title: 'Frontend Development',
     items: [
       { name: 'HTML5', icon: SiHtml5 },
       { name: 'CSS3', icon: SiCss },
       { name: 'React.js', icon: SiReact },
       { name: 'Next.js', icon: SiNextdotjs },
-      { name: 'Tailwind CSS', icon: SiTailwindcss },
+      { name: 'Tailwind CSS v4', icon: SiTailwindcss },
+      { name: 'Axios', icon: Workflow },
+      { name: 'Radix UI', icon: Layout },
+      { name: 'React Markdown', icon: FileCode },
+      { name: 'Remark GFM', icon: FileCode },
     ],
   },
 
@@ -89,13 +99,35 @@ const skillGroups: SkillGroup[] = [
     items: [
       { name: 'Django (MVT)', icon: SiDjango },
       { name: 'Django REST Framework', icon: SiDjango },
+      { name: 'FastAPI', icon: Server },
+      { name: 'Pydantic', icon: Code2 },
+      { name: 'SQLAlchemy', icon: Database },
+      { name: 'Alembic', icon: Database },
       { name: 'REST APIs', icon: Server },
+      { name: 'HTTPX', icon: Network },
       { name: 'JWT Authentication', icon: ShieldCheck },
+      { name: 'DDGS Web Search', icon: Search },
     ],
   },
 
   {
     icon: BrainCircuit,
+    title: 'Generative AI & LLM',
+    items: [
+      { name: 'Retrieval-Augmented Generation (RAG)', icon: BrainCircuit },
+      { name: 'Large Language Models (LLMs)', icon: Cpu },
+      { name: 'Ollama', icon: Cpu },
+      { name: 'Qwen 3.5 9B', icon: BrainCircuit },
+      { name: 'BAAI/bge-m3', icon: Database },
+      { name: 'Semantic Search', icon: Search },
+      { name: 'Vector Embeddings', icon: Database },
+      { name: 'Agent Tool Orchestration', icon: Workflow },
+      { name: 'Prompt Engineering', icon: Code2 },
+    ],
+  },
+
+  {
+    icon: Cpu,
     title: 'AI & Machine Learning',
     items: [
       { name: 'TensorFlow', icon: SiTensorflow },
@@ -122,9 +154,19 @@ const skillGroups: SkillGroup[] = [
     icon: Database,
     title: 'Databases & Data Formats',
     items: [
-      { name: 'PostgreSQL', icon: SiPostgresql },
+      { name: 'PostgreSQL 16', icon: SiPostgresql },
+      { name: 'pgvector', icon: Database },
       { name: 'SQL', icon: Database },
       { name: 'JSON', icon: SiJson },
+    ],
+  },
+
+  {
+    icon: Container,
+    title: 'DevOps & Infrastructure',
+    items: [
+      { name: 'Docker', icon: Container },
+      { name: 'Docker Compose', icon: Container },
     ],
   },
 
@@ -162,7 +204,7 @@ const skillGroups: SkillGroup[] = [
 
   {
     icon: BookOpen,
-    title: 'Concepts',
+    title: 'Core Concepts',
     items: [
       {
         name: 'Object-Oriented Programming',
@@ -180,7 +222,7 @@ export function Skills() {
   return (
     <section
       id="skills"
-      className="mx-auto max-w-6xl scroll-mt-[-6rem] px-6 py-24"
+      className="mx-auto max-w-6xl scroll-mt-[-6rem] px-6 py-28"
     >
       <Reveal>
         <p className="font-mono text-sm text-primary">

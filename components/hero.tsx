@@ -1,3 +1,4 @@
+
 'use client'
 
 import Image from 'next/image'
@@ -10,13 +11,13 @@ import {
 
 const badges = [
   'Python',
+  'FastAPI',
   'Django',
   'Next.js',
-  'TypeScript',
   'PostgreSQL',
-  'AI',
-  'Computer Vision',
-  'Git',
+  'RAG',
+  'Docker',
+  'LLMs',
 ]
 
 const container = {
@@ -39,7 +40,7 @@ const item = {
     y: 0,
     transition: {
       duration: 0.5,
-      ease: [0.21, 0.47, 0.32, 0.98],
+      ease: [0.21, 0.47, 0.32, 0.98] as const,
     },
   },
 }
@@ -89,7 +90,7 @@ export function Hero() {
           variants={item}
           className="mt-5 text-2xl font-semibold text-foreground sm:text-3xl"
         >
-          Python Full-Stack Developer
+          Python Full-Stack Developer & AI Engineer
         </motion.p>
 
         {/* Specialization */}
@@ -106,9 +107,10 @@ export function Hero() {
           className="mx-auto mt-7 max-w-xl leading-relaxed text-muted-foreground lg:mx-0"
         >
           I build modern full-stack applications and intelligent AI-powered
-          solutions using Python, Django, Next.js, and Computer Vision
-          technologies. Passionate about solving real-world engineering
-          problems through intelligent software.
+          solutions using Python, FastAPI, Django, Next.js, and modern AI
+          technologies. Experienced in developing RAG-based applications,
+          machine learning systems, and computer vision solutions to solve
+          real-world engineering problems.
         </motion.p>
 
         {/* Buttons */}

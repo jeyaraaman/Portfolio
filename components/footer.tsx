@@ -19,7 +19,7 @@ export function Footer() {
     </h3>
 
     <p className="text-sm text-muted-foreground">
-      Python Full Stack Developer
+      Python Full Stack Developer & AI Engineer
     </p>
   </div>
 </div>
